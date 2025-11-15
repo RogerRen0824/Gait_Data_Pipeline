@@ -1,0 +1,27 @@
+# Ignore raw and derived data
+Data/
+patients/
+filtered_patients/
+filltered_patients/
+*.csv
+*.parquet
+*.parquet.gzip
+*.xlsx
+*.json
+src/gait_data_pipeline.egg-info/
+*.egg-info/
+
+# Python stuff
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+.idea/
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
