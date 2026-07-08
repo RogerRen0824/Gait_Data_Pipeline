@@ -1,3 +1,12 @@
+## Data Privacy Notice
+
+This package was developed for local processing of sensitive clinical gait data.  
+The original patient-level datasets are not included in this repository due to privacy, ethics, and data protection requirements.
+
+The repository is intended to demonstrate the package structure, processing logic, and feature engineering workflow. All real data processing was performed locally.
+
+
+
 # gait-data-pipeline
 
 A small Python package that provides a **data pipeline for clinical gait / joint movement data**.
